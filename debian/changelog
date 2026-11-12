@@ -1,3 +1,9 @@
+kosmos-welcome (1.6-1~deb13) trixie; urgency=medium
+
+  * Update getting started guide. 
+
+ -- Matteo Piscitelli <matteo@matteopiscitelli.it>  Thu, 12 Nov 2026 18:43:19 +0100
+
 kosmos-welcome (1.5-1~deb13) trixie; urgency=medium
 
   * Update for QT6 on trixie.
